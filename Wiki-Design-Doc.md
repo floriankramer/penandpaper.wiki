@@ -10,7 +10,7 @@ The wiki consists of a tree of entries. An entry consists of a unique id, a set 
 The id of an entry is a url-compatible string. It may only contain [a-zA-Z0-9_-]. The id uniquely identifies an article. No two articles may ever share an id.
 
 ### Attributes
-Attributes allow storing structured data for entries. An attribute consists of an entry id, a predicate and a value. The predicate as well as the value can be any string. Attributes are identified by the combination of all three of their properties, and only have to be unique in regard to the combination of all three. For example the attributes `Steve - Speaks Language - English` `Steve - Speaks Language - French` may both exists in the same wiki.
+Attributes allow storing structured data for entries. An attribute consists of an entry id, a predicate and a value. The predicate as well as the value can be any string. The value will be interpreted as markdown. Attributes are identified by the combination of all three of their properties, and only have to be unique in regard to the combination of all three. For example the attributes `Steve - Speaks Language - English` `Steve - Speaks Language - French` may both exists in the same wiki.
 
 Attributes can be marked as inheritable and as informational. Inheritable attributes also apply to children of their entry. That is, given an entry `parent` and an entry `child` the child will have all attributes applied to it that the parent marks as inheritable. The attributes are then also inherited by children of that child in the same style. If the child defines an attribute with the same predicate as an inheritable attribute of the parent the child no longer inherits any attribute with that predicate.
 

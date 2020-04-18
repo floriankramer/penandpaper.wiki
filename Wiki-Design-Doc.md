@@ -12,7 +12,11 @@ The id of an entry is a url-compatible string. It may only contain [a-zA-Z0-9_-]
 ### Attributes
 Attributes allow storing structured data for entries. An attribute consists of an entry id, a predicate and a value. The predicate as well as the value can be any string. The value will be interpreted as markdown. Attributes are identified by the combination of all three of their properties, and only have to be unique in regard to the combination of all three. For example the attributes `Steve - Speaks Language - English` `Steve - Speaks Language - French` may both exists in the same wiki.
 
-Attributes can be marked as inheritable and as informational. Inheritable attributes also apply to children of their entry. That is, given an entry `parent` and an entry `child` the child will have all attributes applied to it that the parent marks as inheritable. The attributes are then also inherited by children of that child in the same style. If the child defines an attribute with the same predicate as an inheritable attribute of the parent the child no longer inherits any attribute with that predicate.
+Attributes can be marked as inheritable, as dates and as informational. Inheritable attributes also apply to children of their entry. That is, given an entry `parent` and an entry `child` the child will have all attributes applied to it that the parent marks as inheritable. The attributes are then also inherited by children of that child in the same style. If the child defines an attribute with the same predicate as an inheritable attribute of the parent the child no longer inherits any attribute with that predicate.
+
+Informational attributes are used by the Context Information service to summarize entries.
+
+Dates expect their value to be a date (see Special data types) and provide the timeline service with its data source.
 
 #### Special data types
 Certain values of attributes can be interpreted by the wiki. These Are

@@ -57,6 +57,25 @@ Gm Commands:
 * `/cleartiles`
     * Removes any loaded tilemap
 
+## Tilemaps
+Tilemaps can currently only be loaded, not created and only support one level of zoom. This simply serves as a short reference to their format.
+
+A  tilemap is a folder with the following structure:
+* meta.json
+* <zoom>
+    * <y>
+        * <x.png>
+
+meta.json has the following structure:
+```
+{
+  "width": <num columns>,
+  "height": <num rows>,
+  "tilesize": <size of a tile in m>
+}
+```
+
+Tile are always square images. The tilemap is always rendered centered. With the current implementation the optimal tile size appears to be 1024 x 1024. The tilemap can be created by first craeting a large image, and then slicing it into 1024 px chunks. The original image should probably not exceed a resolution of 8192 x 8192.
 
 ## The Wiki
 The wiki is currently under active development, and not yet ready for usage.

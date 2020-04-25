@@ -39,6 +39,23 @@ The remaining tools are used to control the building system
 * Furniture Tool. Creates rectangles that can be used to represent beds, tables, cubpoards etc.
 * Reveal Tool. By default buildings are only visible to the gm (and rendered semi transparently to signify this) Toggles the visibility of all selected building parts for players.
 
+## The Chat
+The chats primary purpose are commands. Use `/help` to receive a list of commands. The up and down arrows can be used to reenter a previously used command.  
+Commands:
+
+* `/roll <d> <d> ...`
+    * Rolls a set of dice. The <d> are the number of sides of the specific die. `/roll 20 20 20 6` would roll three 20 sided and one 6 sided die
+* `/rollp <d> <d> ...`
+    * Rolls a set of dice. The result is only shown to the player invoking the command.
+* `/setname <newname>`
+    * Changes the players name to the newname
+
+
+Gm Commands:
+* `/settiles <path>`
+    * Loads a tile map from the webserver and shows it to all players. Tilemap creation is not yet implemented in the tool. See Tilemaps for a quick description of the expected format
+* `/cleartiles`
+    * Removes any loaded tilemap
 
 
 ## The Wiki

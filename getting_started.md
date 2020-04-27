@@ -78,4 +78,22 @@ meta.json has the following structure:
 Tile are always square images. The tilemap is always rendered centered. With the current implementation the optimal tile size appears to be 1024 x 1024. The tilemap can be created by first craeting a large image, and then slicing it into 1024 px chunks. The original image should probably not exceed a resolution of 8192 x 8192.
 
 ## The Wiki
-The wiki is currently under active development, and not yet ready for usage.
+The wiki is currently under active development, and not yet ready for production usage.
+
+Vie Mode:
+![wiki](https://github.com/floriankramer/penandpaper-wiki-res/raw/master/img/ui_wiki.png)
+Edit Mode:
+![wiki_edit](https://github.com/floriankramer/penandpaper-wiki-res/raw/master/img/ui_wiki_edit.png)
+
+The wiki is currently split into two areas, the Index on the left, and the content area in the center.
+
+### The Index
+In the index new articles can be created `+`, edited `e` or deleted `-`. Subtrees can also be collapsed by clicking on the `+` or `-` on their left, and articles be viewed by clicking on their name.
+
+### The Content Area
+The content area can be in view or edit mode. In view mode it displays a rendered version of the currently selected article, as well as its attributes.
+
+#### Edit Mode
+In edit mode two textareas appear. The upper one contains all attributes. Attributes in here consist of a predicate and a value separated by whitespace. To enter a predicate or a value containing whitespace, use quotation marks `"`.
+
+The second text area contains the content of the article.

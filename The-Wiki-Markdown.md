@@ -21,4 +21,4 @@ The number used for the list mark doesn't matter, the lists will be numbered aut
 Links to other articles `[Link Text](Article_id)` are supported and support autocompletion. To autocomplete a link, type the id, name or alias you want to use as the link text and press space (e.g. `Midga `). Matching entries will then be suggested.
 
 ##### Attribute References
-You can reference the value of an attribute of any entry in the text. The syntax is based upon the link syntax `[<id>:<predicate>`]. The reference will be replaced with a list of all values for that predicate for the given id, or an error if the id, or the predicate on the id do not exist.
+You can reference the value of an attribute of any entry in the text. The syntax is based upon the link syntax `[<id>:<predicate>`]. The reference will be replaced with a list of all values for that predicate for the given id, or an error if the id, or the predicate on the id do not exist. Refernces are autocompleted if the opening brace (`[`) has already been typed an space is pressed. (e.g. `[Midgard: `) should autocomplete all attributes of midgard.

@@ -57,6 +57,8 @@ The timeline service allows for filtering results based upon the existence of at
 ### Article Search
 The article search returns a sorted list of article ids and names. The list is sorted by a rank in descending order. The article search  allows for filtering results based upon the existence of attributes with a given predicate and optionally a given value.
 
+The search also provides a quicksearch endpoint, which uses articles ids, names and aliases for search.
+
 ### Auto Completion
 The auto completion service allows for completing entriy ids and predicates. It takes a context inf the form of a string and tries to find an article / predicate that would replace part of the string. It does this by splitting the context into words, and then first looking for completions for the last word, then for the last two, using more words until the entire context is matched. This allows for matching multiple words.
 
